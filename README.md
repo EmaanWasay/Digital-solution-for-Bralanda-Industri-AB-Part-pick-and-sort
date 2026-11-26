@@ -4,7 +4,6 @@
 
 Built in the course *Project in AI* (PAI700, 7.5 hp) at University West (Högskolan Väst), autumn 2026, together with the industry partner **Brålanda Industri AB**.
 
-![Sorting screen: the current part is outlined on the sheet, with its pallet and a Confirm button](docs/screenshots/sorting.png)
 
 ---
 
@@ -36,7 +35,6 @@ There is **no camera**. Shiny sheet metal reflects light, so camera recognition 
 
 **C. Summary**: for example "3 pallets · 33 pieces · 0 corrections", the time taken, and any missing or scrapped parts to report so they can be cut again.
 
-![Setup: which parts go on which pallet, with look-alike warnings](docs/screenshots/setup.png)
 
 ## Features
 
@@ -51,7 +49,6 @@ There is **no camera**. Shiny sheet metal reflects light, so camera recognition 
 - **Built for the shop floor**: designed for a 1920 × 1080 touch screen, with big touch targets for gloved hands, high contrast and readability from about 1.5 m.
 - **Progress survives a page reload.** English and Swedish interface (the Swedish is a draft).
 
-![Summary screen after a completed sheet](docs/screenshots/summary.png)
 
 ## Getting started
 
@@ -126,13 +123,3 @@ The job format is kept in a single module (`src/nest-loader.js`), so another exp
 ## Status
 
 This is a university mock-up for testing the workflow with users. It is not production software.
-
-## Team
-
-| Name | Role |
-| --- | --- |
-| Tijani-Ahmed Oboirien | Technical lead (systems and data) |
-| Hussein Lekis | Research and documentation lead |
-| Ch Emaan Wasay | Design and testing lead (UI/UX, test planning) |
-
-Thanks to **Brålanda Industri AB** for the real production problem and the job files.
